@@ -1,0 +1,26 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.container{
+    border: 2px solid green;
+    background-color: lightgrey;
+    display: flex;
+    border-color: red;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column-reverse;
+}
+.caja {
+    width: 200px;
+    padding: 30px;
+    margin: 30px;
+    border : 2px solid black;
+    background-color: aqua;
+}
+.caja:hover{
+    background-color: yellow;
+    border-color: blue;
+}
